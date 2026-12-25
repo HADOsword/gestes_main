@@ -1,0 +1,51 @@
+===== M1 =====
+              precision    recall  f1-score   support
+
+        fist       1.00      0.98      0.99       107
+  one_finger       0.84      0.62      0.71       106
+ two_fingers       0.70      1.00      0.82       105
+   open_hand       0.99      0.94      0.97       109
+   thumbs_up       0.95      0.85      0.90       109
+
+    accuracy                           0.88       536
+   macro avg       0.89      0.88      0.88       536
+weighted avg       0.90      0.88      0.88       536
+
+===== M2 =====
+              precision    recall  f1-score   support
+
+        fist       1.00      0.99      1.00       107
+  one_finger       0.94      0.94      0.94       106
+ two_fingers       0.95      0.99      0.97       105
+   open_hand       0.97      1.00      0.99       109
+   thumbs_up       0.98      0.93      0.95       109
+
+    accuracy                           0.97       536
+   macro avg       0.97      0.97      0.97       536
+weighted avg       0.97      0.97      0.97       536
+
+===== M3 =====
+              precision    recall  f1-score   support
+
+        fist       1.00      0.96      0.98       107
+  one_finger       0.84      0.50      0.63       106
+ two_fingers       0.66      0.98      0.79       105
+   open_hand       0.96      1.00      0.98       109
+   thumbs_up       0.99      0.91      0.95       109
+
+    accuracy                           0.87       536
+   macro avg       0.89      0.87      0.86       536
+weighted avg       0.89      0.87      0.87       536
+
+===== M4 =====
+              precision    recall  f1-score   support
+
+        fist       1.00      1.00      1.00       107
+  one_finger       0.98      0.84      0.90       106
+ two_fingers       0.87      1.00      0.93       105
+   open_hand       0.99      1.00      1.00       109
+   thumbs_up       0.99      0.97      0.98       109
+
+    accuracy                           0.96       536
+   macro avg       0.97      0.96      0.96       536
+weighted avg       0.97      0.96      0.96       536
